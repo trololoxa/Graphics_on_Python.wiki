@@ -9,4 +9,4 @@ Here all my todo's for this wiki:
 8. How to add your own shaders to shader manager
 9. Structure (Entity-Component-System, but with managers, rhat control mostly everything)
 10. Explain Logger
-11. None
+11. Figure out how to force new lines in github wiki
